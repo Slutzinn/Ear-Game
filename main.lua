@@ -1,11 +1,13 @@
 local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 local Window = Rayfield:CreateWindow({
-   Name = "Ear Game"
-LoadingTitle = "Automation by Dazzling"
-LoadingSubtitle = "Ready to Deploy"
-   ConfigurationSaving = { Enabled = false }
- })
+    Name = "Ear Game",
+    LoadingTitle = "Automation by Dazzling",
+    LoadingSubtitle = "Ready to Deploy",
+    ConfigurationSaving = {
+        Enabled = false
+    }
+})
 
 -- Abas do Painel
 local TabCards = Window:CreateTab("Cartões & Portas", nil)
